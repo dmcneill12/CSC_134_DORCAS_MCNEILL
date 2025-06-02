@@ -12,6 +12,7 @@ int main(){
     cout<<"////////////////////////////////////////////////"<<endl;
     cout<<"/              My Favorite Movie               /"<<endl;
     cout<<"////////////////////////////////////////////////"<<endl;
-    
+    cout<<"               Godzilla King of the MNonsters"<<endl;
+    cout<<"               Main Characters                  "<<endl;
 
 }
