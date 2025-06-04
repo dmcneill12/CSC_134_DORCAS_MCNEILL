@@ -1,6 +1,6 @@
-//@author:Dorcas McNeill
-//@ 6/2/2025
-//@purpose: This program prints my favorite movie and its characters neatly onto the console
+//@Author:Dorcas McNeill
+//@Date: 6/2/2025
+//@Purpose: This program prints my favorite movie and its characters neatly onto the console
 
 
 #include <iostream>

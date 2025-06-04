@@ -1,6 +1,6 @@
-//@author: Dorcas McNeill
-//@date: 05/28/2025
-//purpose: This is my first c++ program and it simply prints the string Hellow World! to the console
+//@Author: Dorcas McNeill
+//@Date: 05/28/2025
+//Purpose: This is my first c++ program and it simply prints the string Hellow World! to the console
 
 //include the iostream directive
 #include <iostream>

@@ -1,6 +1,6 @@
-//@author:Dorcas McNeill
-//@ 6/2/2025
-//@purpose: This program divides an integer value by zero
+//@Author:Dorcas McNeill
+//@Date 6/2/2025
+//@Purpose: This program divides an integer value by zero
 
 #include <iostream>
 //use namespace

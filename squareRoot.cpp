@@ -1,6 +1,6 @@
-//@author:Dorcas McNeill
-//@ 6/2/2025
-//@purpose: This program calculates the square root of an integer
+//@Author:Dorcas McNeill
+//@Date 6/2/2025
+//@Purpose: This program calculates the square root of an integer
 
 #include <iostream>
 #include <cmath>
