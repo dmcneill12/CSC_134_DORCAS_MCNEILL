@@ -9,10 +9,16 @@ using namespace std;
 
 int main(){
     cout <<""<<endl;
-    cout<<"////////////////////////////////////////////////"<<endl;
-    cout<<"/              My Favorite Movie               /"<<endl;
-    cout<<"////////////////////////////////////////////////"<<endl;
-    cout<<"               Godzilla King of the MNonsters"<<endl;
-    cout<<"               Main Characters                  "<<endl;
-
+    cout<<"//////////////////////////////////////////////"<<endl;
+    cout<<"/           My Favorite Movie               /"<<endl;
+    cout<<"/////////////////////////////////////////////"<<endl;
+    cout<<"       Godzilla King of the Monsters"<<endl;
+    cout<<"               Characters                  "<<endl;
+    cout<<"               Godzilla"<<endl;
+    cout<<"               Ghidora"<<endl;
+    cout<<"               Mark Russell"<<endl;
+    cout<<"               Madison Russell"<<endl;
+    cout<<"               Emma Russell"<<endl;
+    cout<<"               Dr.Serizawa"<<endl;
+    cout<<"//////////////////////////////////////////////"<<endl;
 }
