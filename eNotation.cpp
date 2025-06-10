@@ -6,7 +6,8 @@
 using namespace std;
 int main(){
     // Avogardo's number is 6.02214076* 10**23
-    long double Num= 6.02214076e23;
+    long double Num;
+     Num= 6.02214076e23;
     cout<<"Avogardo's Number using E notation is: "<<Num<<endl;
     return 0;
 
