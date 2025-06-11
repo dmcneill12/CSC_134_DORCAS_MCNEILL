@@ -12,5 +12,5 @@ int main(){
     float R= 19;
     float A;
     A= P*(R*R);
-    cout<<"The area for the circle is: "<<A<<endl;
+    cout<<"The area for the circle with a radius of 19 is: "<<A<<endl;
 }
