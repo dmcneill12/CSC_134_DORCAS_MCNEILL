@@ -6,13 +6,19 @@
 using namespace std;
 
 int main(){
+    //G= Grade
     int gradeCount=0;
-    float Grade;
-    float sum=0.0;
+    float G;
+    float Sum=0.0;
 
     while (gradeCount<10){
-        cout<<" Enter grade Number "<<(gradeCount+1)<<" : ";
-        cin>>Grade;\
+        cout<<" Enter Grade Number "<<(gradeCount+1)<<" : ";
+        cin>>G;
+        Sum += G;
         gradeCount++;
     }
+    //Ave= Grade average
+    float Ave;
+    Ave = Sum/10;
+    cout<<"The aveerage for all 10 grades is: "<<Ave<<endl;
 }
