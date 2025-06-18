@@ -7,5 +7,12 @@
 using namespace std;
 
 int main(){
+    //sqrt(X^2+Y^2)=C^2
+    //C= hypotenuse P=Pi
+    //atan() converts radians to degrees using 180/Pi
+    float X;
+    float Y;
+    X= 3.0;
+    Y= 4.0;
 
 }
