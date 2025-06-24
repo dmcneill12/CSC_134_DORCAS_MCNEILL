@@ -7,6 +7,9 @@ using namespace std;
 
 int main(){
     int Num=0;
-    for()
+    for (Num;
+    Num<=10; Num++){
+        cout<<"Loop Counter Number: "<<Num<<endl;
+    }
+    }
     
-}
