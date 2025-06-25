@@ -10,7 +10,7 @@ int main(){
     int A=0;
     int Num=0;
     for (Num;
-        Num<100;Num++){
+        Num<=100;Num++){
         A +=1;
     
     }
