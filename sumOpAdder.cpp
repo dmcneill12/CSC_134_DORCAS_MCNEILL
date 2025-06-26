@@ -11,7 +11,7 @@ int main(){
   for(int Num=0;
 Num<50; Num++){
     sumOp= Num +adder;
-    cout<<"Iteration Num: "<<Num<<": sumOp:"<<sumOp<<endl;
+    cout<<"Iteration Num: "<<Num<<" | sumOp:"<<sumOp<<endl;
 }
 
 }
