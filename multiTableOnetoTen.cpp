@@ -4,3 +4,16 @@
 
 #include <iostream>
 using namespace std;
+
+int main(){
+    for(int R=1;
+    R<=10; R++){
+        
+        for (int C=1;
+        C<=10; C++){
+            cout<<R*C<<"\t";
+        }
+        cout<<endl;
+
+    }
+}
