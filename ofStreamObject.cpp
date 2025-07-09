@@ -11,7 +11,7 @@ int main(){
 
        ofstream outputFile;
     outputFile.open("lab1.txt");
-    cout<<"Currently Writting Text File."<<endl;
+    cout<<"Currently Writing Text File."<<endl;
     outputFile<<"Bourne Identity\n";
     outputFile<<"Star Wars Episode IV\n";
     outputFile<<"The Hunger Games\n";
