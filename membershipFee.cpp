@@ -12,5 +12,8 @@ int main(){
     cout<<"Pinehurst Projected Membership Fee\n";
     cout<<"**********************************\n";
     for(int Y=1;
-    Y<=5)
+    Y<=5;Y++){
+        MF = MF + (MF*R);
+        cout<<"Year "<<Y<<": $"<<MF<<endl;
+    }
 }
