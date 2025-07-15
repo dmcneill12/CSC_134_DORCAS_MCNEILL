@@ -9,10 +9,14 @@ using namespace std;
 
 int main(){
     ifstream inputFile;
-    string Name;
-    inputFile.open("friends.txt");
+    string FN,LN;
+    inputFile.open("C:\\Users\\Dorcas\\Downloads\\friends.txt");
     cout<<"Reading Data..\n";
 
-    inputFile>>Name;
-
+    while (inputFile>>FN>>LN){
+        cout<<FN<<" "<<LN<<endl;
+    }
+    
+    inputFile.close();
+    cout<<"Done"<<endl;
 }
