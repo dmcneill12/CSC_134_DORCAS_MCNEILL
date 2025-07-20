@@ -36,7 +36,7 @@ int main(){
         T +=Num;
     }
     if (T % 10 == 0){
-        cout<<"Card Number "<<S<<"is valid."<<endl;
+        cout<<"Card Number "<<S<<" is valid."<<endl;
         break;
     } else{ cout<<"Card Number "<<S<<" invalid. Try again.";
         cout<<" Enter Credit Card Number: ";
