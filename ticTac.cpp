@@ -68,7 +68,7 @@ using namespace std;
         B[R][C]=P;
         viewBoard();
         if (Win(P)){
-            cout<<"Player "<<P<< "Wins.\n";
+            cout<<"Player "<<P<< " Wins.\n";
             Over= true;
         }else if (Tie()){
             cout<<"Game Tied.\n";
